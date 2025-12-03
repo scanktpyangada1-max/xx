@@ -1,0 +1,21 @@
+{
+    "name": "gamba-discord-kick-listener",
+    "version": "1.0.0",
+    "description": "Discord and Kick.com listener for Gamba promo codes",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "keywords": [
+        "discord",
+        "kick",
+        "websocket",
+        "gamba"
+    ],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "ws": "^8.14.2",
+        "pusher-js": "^8.4.0-rc2"
+    }
+}
